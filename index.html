@@ -1,0 +1,44 @@
+<!-- Capa: Presentación -->
+
+<!-- Este archivo muestra la interfaz visual de la aplicación.
+Aquí se encuentran los botones y elementos que el usuario ve
+y con los que puede interactuar.
+
+También conecta con los archivos de estilos (estilos.css)
+y la lógica de la aplicación (logica.js). -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capas</title>
+
+    <!-- Para enlazar con el archivo de estilo "style.css" -->
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <!-- Division de interfaz del usuario -->
+    <div class="container">
+<!-- 
+        Apartado donde va el titulo y el subtitulo -->
+        <h1 class="ejemplo">Ejemplo Basico</h1>
+        <h2>Suma de dos numeros</h2>
+        <!-- campos que llena el usuario con numeros -->
+        <input type="number" id="num1" placeholder="numero 1">
+        <input type="number" id="num2" placeholder="numero 2">
+        <!-- boton que hace la funcion de sumar -->
+        <button onclick="sumar()">SUMAR</button>
+        <!-- Parrafo donde se mostrara el resultado de la funcion -->
+        <p id="resultado"></p>
+    </div>
+    
+    <!-- Primero se carga la capa de datos -->
+    <script src= "datos.js"></script> 
+    <!-- Enseguida se carga la capa de logica -->
+    <script src= "logica.js"></script> 
+
+</body>
+</html>
+

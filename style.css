@@ -1,0 +1,77 @@
+/*Capa: Presentación
+
+Este archivo define la apariencia visual de la aplicación:
+colores, tamaños, márgenes y diseño de los elementos HTML.
+No contiene lógica ni manejo de datos.
+*/
+body{
+    font-family: sans-serif;
+    background-color: #d7da2e;
+    background-image: url(images.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container{
+    background-color: rgba(59, 126, 202, 0.644);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px 0 rgb(0, 0, 0, 0.1);
+    width: 300px
+}
+
+h1{
+    text-align: left;
+    color: aliceblue;
+}
+
+h2{
+    color: rgb(255, 255, 255);
+    margin-bottom: 1.5rem;
+    text-align: left;
+    
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #333;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+input:focus{
+    border-color: #4f0ca7;
+    outline: none;
+    box-shadow: 0 0 5px rgba(30, 197, 169, 0.2);
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: rgba(30, 146, 214, 0.801);
+    color: beige;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+button:hover{
+    background-color: #eed918c2;
+}
+
+#resultado{
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: rgb(255, 241, 241);
+    text-align: center;
+} 
